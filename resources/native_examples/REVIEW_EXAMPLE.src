@@ -1,0 +1,9 @@
+; STUDY ONLY - isolated arithmetic, not controller-validated
+DEF REVIEW_EXAMPLE()
+  DECL INT parts
+  DECL INT defects
+  DECL INT goodParts
+  parts = 80
+  defects = 5
+  goodParts = parts - defects
+END
